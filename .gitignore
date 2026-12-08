@@ -1,0 +1,32 @@
+# ===== DADOS DE CLIENTES (LGPD) — NUNCA versionar =====
+dados/
+*.db
+*.db-*
+*.sqlite*
+*.log
+
+# Exportações e planilhas podem conter dados de clientes
+*.csv
+*.xls
+*.xlsx
+*.pdf
+
+# Cópias de segurança e pacotes
+*.zip
+*.7z
+*.rar
+*.bak
+backup*/
+
+# Segredos
+.env
+.env.*
+*.pem
+*.key
+
+# Temporários
+__pycache__/
+*.pyc
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
